@@ -5,8 +5,8 @@
     {
       "id": "io.github.kovrzwvh.medusa_discovery",
       "name": "Medusa Discovery",
-      "version": "1.3.3",
-      "versionCode": 9,
+      "version": "1.3.4",
+      "versionCode": 10,
       "apiVersion": 1,
       "author": "Medusa",
       "description": "A YouTube Music-inspired discovery Home with quick picks, personalised shelves, favourites and playlists. Playback and downloads remain with your audio-source extensions.",
@@ -45,7 +45,7 @@
         "playlists"
       ],
       "min_app_version": "2.1.0",
-      "changelog": "1.3.3 — allow the full set of Spotify artwork CDN hosts used by the app, including pickasso.spotifycdn.com.",
+      "changelog": "1.3.4 — allow charts-images.scdn.co for Spotify chart artwork in Home.",
       "repo": "kovrzwvh/Medusa-extension-"
     }
   ]
