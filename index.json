@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "name": "Medusa Community Extensions",
+  "extensions": [
+    {
+      "id": "io.github.medusa.custom-discovery",
+      "name": "Medusa Discovery",
+      "version": "1.2.1",
+      "versionCode": 4,
+      "apiVersion": 1,
+      "author": "Medusa",
+      "description": "Adds Spotify discovery shelves to Home and song, artist and playlist results to Search. It does not provide audio playback or downloads.",
+      "actions": [
+        {
+          "name": "home.sections",
+          "why": "Add Spotify discovery and library shelves to Home."
+        },
+        {
+          "name": "search.provide",
+          "why": "Add songs, artists and playlists to Search."
+        },
+        {
+          "name": "spotify.catalog",
+          "why": "Read Spotify Home, search and radio catalogue data."
+        },
+        {
+          "name": "library.read",
+          "why": "Read liked songs and playlists you own for Home shelves."
+        },
+        {
+          "name": "notify",
+          "why": "Show a short message when a song-radio shortcut is tapped."
+        }
+      ],
+      "url": "https://github.com/kovrzwvh/Medusa-extension-",
+      "sha256": "",
+      "size": 0,
+      "category": "tools",
+      "tags": [
+        "discovery",
+        "home",
+        "search",
+        "radio",
+        "library",
+        "playlists"
+      ],
+      "min_app_version": "2.1.0",
+      "changelog": "1.2.1 — fixes the declared permissions to match the Spotify catalogue and library APIs used by the extension.",
+      "repo": "kovrzwvh/Medusa-extension-"
+    }
+  ]
+}
