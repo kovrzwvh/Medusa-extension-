@@ -1,8 +1,8 @@
 {
   "id": "io.github.kovrzwvh.medusa_discovery",
   "name": "Medusa Discovery",
-  "version": "1.3.3",
-  "versionCode": 9,
+  "version": "1.3.4",
+  "versionCode": 10,
   "apiVersion": 1,
   "minAppVersion": "2.1.0",
   "author": "Medusa",
@@ -46,7 +46,7 @@
       "The built-in Library screen remains unchanged; library-aware content is added to Home."
     ]
   },
-  "changelog": "1.3.3 — allow the full set of Spotify artwork CDN hosts used by the app, including pickasso.spotifycdn.com.",
+  "changelog": "1.3.4 — allow charts-images.scdn.co for Spotify chart artwork in Home.",
   "media": {
     "hosts": [
       "i.scdn.co",
@@ -56,7 +56,8 @@
       "image-cdn-fa.spotifycdn.com",
       "thisis-images.spotifycdn.com",
       "seeded-session-images.scdn.co",
-      "pickasso.spotifycdn.com"
+      "pickasso.spotifycdn.com",
+      "charts-images.scdn.co"
     ]
   }
 }
