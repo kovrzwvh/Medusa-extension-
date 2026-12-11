@@ -84,27 +84,23 @@
       var own = items(mine, 'playlist');
       if (own.length) out.push(section('Your playlists', 'Made and collected by you', { type: 'playlists', title: 'Your playlists', items: own }));
     }
+    if (!out.length) {
+      out.push({ type: 'text', style: 'caption', text: 'No discovery shelves are available yet. Sign in to Spotify and enable the required catalogue and library permissions, or refresh Home.' });
+    }
     return out.filter(Boolean).slice(0, 10);
   });
 
   myspoti.provide('search', function (input) {
     var q = String((input && input.query) || '').trim();
     if (!q) return [];
-    var result = safeCall(function () { return myspoti.spotify.search.all(q, 10); }, null);
-    if (!result) return [{ type: 'text', style: 'caption', text: 'Search catalogue is unavailable. Check your Spotify sign-in.' }];
-    var out = [];
-    var tracks = items(result.tracks || (result.track && result.track.items), 'track');
-    var artists = items(result.artists || (result.artist && result.artist.items), 'artist');
-    var playlists = items(result.playlists || (result.playlist && result.playlist.items), 'playlist');
-    if (tracks.length) {
-      out.push({ type: 'tracks', title: 'Songs', items: tracks });
-      var radio = radioCard(arr(result.tracks || (result.track && result.track.items))[0]);
-      if (radio) out.push(radio);
-    }
-    if (artists.length) out.push({ type: 'artists', title: 'Artists', items: artists });
-    if (playlists.length) out.push({ type: 'playlists', title: 'Playlists', items: playlists });
-    if (!out.length) out.push({ type: 'text', style: 'caption', text: 'No matching songs, artists or playlists.' });
-    return out.slice(0, 10);
+    // The current public extension API exposes audio-source and download-source hooks,
+    // but no cross-extension catalogue-search hook. Do not silently substitute Spotify
+    // catalogue results when the user expects results from installed Medusa providers.
+    return [{
+      type: 'text',
+      style: 'caption',
+      text: 'Provider-based search is not available through the current Medusa extension API yet. This extension will not show Spotify-only results as if they came from your installed audio providers.'
+    }];
   });
 
   myspoti.provide('tap', function (input) {
