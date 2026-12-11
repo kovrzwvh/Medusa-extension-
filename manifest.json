@@ -1,0 +1,42 @@
+{
+  "id": "io.github.medusa.custom-discovery",
+  "name": "Medusa Discovery",
+  "version": "1.2.0",
+  "versionCode": 3,
+  "apiVersion": 1,
+  "minAppVersion": "2.1.0",
+  "author": "Medusa",
+  "description": "A customised music discovery layer: a personalised Home feed, unified song/artist/playlist search, song radio shortcuts, and library-aware shelves. Playback and downloads remain with your audio-source extensions.",
+  "category": "tools",
+  "tags": [
+    "discovery",
+    "home",
+    "search",
+    "radio",
+    "library",
+    "playlists"
+  ],
+  "actions": [
+    {
+      "name": "home.sections",
+      "why": "Add a personalised discovery feed to Home."
+    },
+    {
+      "name": "search.provide",
+      "why": "Add songs, artists, playlists and song-radio shortcuts to Search."
+    },
+    {
+      "name": "settings.page",
+      "why": "Let you configure the discovery shelves."
+    }
+  ],
+  "welcome": {
+    "message": "Welcome to Medusa Discovery. It adds a customised discovery feed and richer search while leaving audio playback and downloads to your existing source extensions.",
+    "steps": [
+      "Sign in to Spotify in MySpoti to use Spotify catalogue and library shelves.",
+      "Keep your preferred audio-source and download-source extensions enabled; this extension does not stream or download audio.",
+      "Home and Search receive Medusa Discovery sections. The built-in Library screen remains in place because the current extension API has no Library screen replacement hook."
+    ]
+  },
+  "changelog": "1.2.0 — package compatibility pass: uses the known working tools category, removes unneeded settings declarations, and includes an icon."
+}
