@@ -3,7 +3,7 @@
   "name": "Medusa Community Extensions",
   "extensions": [
     {
-      "id": "io.github.medusa.custom-discovery",
+      "id": "io.github.kovrzwvh.medusa_discovery",
       "name": "Medusa Discovery",
       "version": "1.2.1",
       "versionCode": 4,
