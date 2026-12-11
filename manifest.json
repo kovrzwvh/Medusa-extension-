@@ -1,8 +1,8 @@
 {
   "id": "io.github.kovrzwvh.medusa_discovery",
   "name": "Medusa Discovery",
-  "version": "1.2.1",
-  "versionCode": 4,
+  "version": "1.2.2",
+  "versionCode": 5,
   "apiVersion": 1,
   "minAppVersion": "2.1.0",
   "author": "Medusa",
@@ -46,5 +46,5 @@
       "The built-in Library screen remains unchanged; library-aware content is added to Home."
     ]
   },
-  "changelog": "1.2.1 — fixes the declared permissions to match the Spotify catalogue and library APIs used by the extension."
+  "changelog": "1.2.2 — stops presenting Spotify catalogue results as provider search; explains when Home discovery data is unavailable."
 }
